@@ -1,0 +1,11 @@
+#ersion: '3'
+services:
+  #  myservice:
+    one:
+      image: ubuntu
+      command: /bin/bash -c "while true; do echo 'Hello one'; sleep 5; done"
+    
+    two:
+      image: ubuntu
+      command: /bin/bash -c "while true; do echo 'Hello two'; sleep 5; done"
+    
